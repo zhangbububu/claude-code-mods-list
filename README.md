@@ -878,6 +878,7 @@ Draws the goal, the next step, the subagents, or a menu you can press. [All 396 
 | **[xcpane](https://claudecodemod.com/mods/xcpane)**<br>by [griches](https://github.com/griches/xcpane) | Turns xcodebuild and swift build output into a live pane of errors grouped by file, and hands Claude the parsed diagnostics instead of the raw log. | Sees tool calls; Calls another program on this machine |
 | **[xcrew](https://claudecodemod.com/mods/xcrew)**<br>by [breferrari](https://github.com/breferrari/xcrew) | Draws a live line above the prompt for each Xcode build and test, gives Claude only the failures, and asks you before Claude rewrites a generated project file. | Sees tool calls; Holds a command; Calls another program on this machine; Reaches the network or an outside service |
 | **[zcode-executor](https://claudecodemod.com/mods/zcode-executor)**<br>by [KyoMio](https://github.com/KyoMio/zcode-executor) | For zcode-executor, which hands Claude's tasks to the local ZCode agent, draws a live pane of this project's ZCode sessions and the requests waiting on you. | Sees tool calls; Calls another program on this machine; Reaches the network or an outside service; **By default, sends session text to Z.ai, or to TypeSafe Jev instead** |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 <p align="right"><a href="#claude-code-mods-list">Back to top ↑</a></p>
 
